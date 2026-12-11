@@ -6,9 +6,9 @@ This is an independent, unofficial fan-made project. **Kokos Programming Languag
 
 ## ✨ Features
 - **Minecraft Integration (`kokos.mc.*`):** Compile `.kokos` scripts directly into auto-running Minecraft datapacks (`.mcfunction`) with custom gravity, mob roles, chaotic effects, and global chat broadcasts.
-- **Strict Type System:** `number`, `string`, `boolean`, `path`, `list`, `object` (`.obj` 3D model validation), `property`, `event`, `empty`, `normal`.
+- *Variables Type System:** `number`, `string`, `boolean`, `path`, `list`, `object` (`.obj` 3D model validation), `property`, `event`, `empty`, `normal`.
 - **Math Mode:** Explicit `matematika in kokos` or `maths in kokos` header for calculations.
-- **Luau-style Blocks:** Functions (`kokos.function ... kokoskok`), loops (`kokos.loop N times ... kokoskok`), and conditions (`if ... then ... kokoskok`).
+- **Lua-style Blocks:** Functions (`kokos.function ... kokoskok`), loops (`kokos.loop N times ... kokoskok`), and conditions (`if ... then ... kokoskok`).
 - **Live Linter:** Real-time error checking and custom file icon in Visual Studio Code.
 
 ## ⛏️ Minecraft Example (`chaos.kokos`)
@@ -49,3 +49,4 @@ startGame("Robinson")
 ## 🛠️ How to Install & Run
 1. **VS Code Extension:** Download `package.json`, `extension.js`, `kokos.tmLanguage.json`, and `Official_Kokos_logo.png` into `.vscode/extensions/kokos.kokos-lang-1.0.0` and reload VS Code.
 2. **Compiler (`kokos.js`):** Run `node kokos.js yourfile.kokos` using Node.js to execute your code or generate a ready-to-use Minecraft datapack.
+3. Official Kokos Programming Language Extension Coming Soon!
