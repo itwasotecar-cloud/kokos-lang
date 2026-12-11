@@ -1,0 +1,26 @@
+{
+  "name": "kokos-lang",
+  "displayName": "Kokos Language",
+  "version": "1.0.0",
+  "publisher": "kokos",
+  "description": "Kokos programming language",
+  "activationEvents": ["onLanguage:kokos"],
+  "main": "./extension.js",
+  "engines": { "vscode": "^1.70.0" },
+  "contributes": {
+    "languages": [{
+      "id": "kokos",
+      "aliases": ["Kokos", "kokos"],
+      "extensions": [".kokos"],
+      "icon": {
+        "light": "./Official_Kokos_logo.png",
+        "dark": "./Official_Kokos_logo.png"
+      }
+    }],
+    "grammars": [{
+      "language": "kokos",
+      "scopeName": "source.kokos",
+      "path": "./kokos.tmLanguage.json"
+    }]
+  }
+}

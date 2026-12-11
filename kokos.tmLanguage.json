@@ -1,0 +1,52 @@
+{
+  "scopeName": "source.kokos",
+  "patterns": [
+    {
+      "name": "comment.line.double-slash.kokos",
+      "match": "//.*$"
+    },
+    {
+      "name": "keyword.other.directive.kokos",
+      "match": "\\b(matematika|maths)\\s+in\\s+kokos\\b"
+    },
+    {
+      "name": "support.function.kokos",
+      "match": "\\bkokos\\.(print|function|loop|add|random|ask)\\b"
+    },
+    {
+      "name": "keyword.operator.type.kokos",
+      "match": "\\bkokos\\.type\\s*="
+    },
+    {
+      "name": "variable.other.property.kokos",
+      "match": "\\.path\\b"
+    },
+    {
+      "name": "storage.type.kokos",
+      "match": "\\b(boolean|string|number|path|list|object|empty|property|event|normal)\\b"
+    },
+    {
+      "name": "keyword.control.kokos",
+      "match": "\\b(kokos|if|then|times|kokoskok)\\b"
+    },
+    {
+      "name": "string.quoted.template.kokos",
+      "begin": "`",
+      "end": "`",
+      "patterns": [
+        {
+          "name": "variable.other.kokos",
+          "match": "#\\{.*?\\}"
+        }
+      ]
+    },
+    {
+      "name": "string.quoted.double.kokos",
+      "match": "\".*?\""
+    },
+    {
+      "name": "constant.numeric.kokos",
+      "match": "\\b[0-9]+(\\.[0-9]+)?\\b"
+    }
+  ]
+}
