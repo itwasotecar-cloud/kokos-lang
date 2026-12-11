@@ -5,7 +5,7 @@ This is an independent, unofficial fan-made project. **Kokos Programming Languag
 **Kokos** is a clean, fun, and strict programming language designed for learning, game scripting, and **Minecraft Java Edition** automation.
 
 ## ✨ Features
-- **Minecraft Integration (`kokos.mc.*`):** Compile `.kokos` scripts directly into auto-running Minecraft datapacks (`.mcfunction`) with custom gravity, mob roles, chaotic `twinSlop` effects, and global chat broadcasts.
+- **Minecraft Integration (`kokos.mc.*`):** Compile `.kokos` scripts directly into auto-running Minecraft datapacks (`.mcfunction`) with custom gravity, mob roles, chaotic effects, and global chat broadcasts.
 - **Strict Type System:** `number`, `string`, `boolean`, `path`, `list`, `object` (`.obj` 3D model validation), `property`, `event`, `empty`, `normal`.
 - **Math Mode:** Explicit `matematika in kokos` or `maths in kokos` header for calculations.
 - **Luau-style Blocks:** Functions (`kokos.function ... kokoskok`), loops (`kokos.loop N times ... kokoskok`), and conditions (`if ... then ... kokoskok`).
